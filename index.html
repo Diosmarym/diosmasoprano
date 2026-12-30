@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Diosma Soprano</title>
+<meta name="description" content="Soprano para bodas, misas y ceremonias en Bucaramanga y su área metropolitana. Elige tus canciones y cotiza por WhatsApp.">
+<meta property="og:title" content="Diosma Soprano · Música en vivo para ceremonias">
+<meta property="og:description" content="Escúchala, elige tus canciones y cotiza tu fecha.">
+<meta property="og:image" content="img/compartir.jpg">
+<meta name="theme-color" content="#15100d">
+<link rel="icon" href="logo/icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&display=swap">
+<style>
+:root{color-scheme:light;--eb:#15100d;--eb2:#1f1814;--perla:#f6f2ea;--cham:#cfb58a;--bronce:#7d6138;--lin:#15100d2e;--lin2:#cfb58a59}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--perla);color:var(--eb);font:17px/1.7 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(38px,5.4vw,72px);letter-spacing:-.015em}
+img,video{display:block;max-width:100%}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--cham);outline-offset:4px}
+[hidden]{display:none!important}
+.b{padding:clamp(80px,11vw,168px) max(6vw,22px)}.w{max-width:1240px;margin:auto}
+.osc{background:var(--eb);color:var(--perla)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:13px 32px;border:1px solid var(--cham);background:var(--cham);color:var(--eb);font-weight:500;text-decoration:none;transition:background .35s,color .35s}
+.btn:hover{background:var(--perla);border-color:var(--perla)}
+.btn.l{background:none;color:inherit}.btn.l:hover{background:var(--cham);color:var(--eb)}
+
+header{position:sticky;top:0;z-index:9;background:var(--eb);color:var(--perla);display:flex;align-items:center;gap:30px;padding:12px max(6vw,22px)}
+header img{width:158px}header nav{margin-left:auto;display:flex;gap:36px;align-items:center;font-size:16px}
+header a{text-decoration:none}nav a{padding:10px 0;transition:color .3s}nav a:hover{color:var(--cham)}
+nav a:last-child{border-bottom:1px solid var(--cham)}
+
+.hero{position:relative;background:var(--eb);color:var(--perla);min-height:min(860px,calc(100svh - 74px));display:flex;align-items:flex-end;overflow:hidden}
+.hero picture{position:absolute;inset:0 0 0 46%}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero picture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--eb),#15100d00 26%),linear-gradient(0deg,#15100dcc,#15100d00 42%)}
+.hero>div{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:60px 0 64px;width:88%}
+.hero h1{font-size:clamp(52px,7.4vw,112px);line-height:.94;letter-spacing:-.025em;max-width:6.2em}
+.hero p{font-size:19px;max-width:25em;margin:28px 0 36px}
+.fin{display:flex;flex-wrap:wrap;gap:28px 56px;align-items:center;justify-content:space-between}
+.fila{display:flex;flex-wrap:wrap;gap:14px}
+.voz{display:flex;align-items:center;gap:18px;width:330px}
+.voz button{flex:none;width:58px;height:58px;border-radius:50%;border:1px solid var(--cham);background:#15100d99;color:var(--cham);display:grid;place-items:center;transition:background .3s,color .3s}
+.voz button:hover{background:var(--cham);color:var(--eb)}
+.voz svg,.play svg{width:18px;fill:currentColor}.voz div{flex:1}.voz label{font-size:16px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:24px;background:none;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--cham)}input[type=range]::-moz-range-track{height:1px;background:var(--cham)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:11px;height:11px;margin-top:-5px;border-radius:50%;background:var(--cham)}input[type=range]::-moz-range-thumb{width:11px;height:11px;border:0;border-radius:50%;background:var(--cham)}
+
+.sobre{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,8vw,120px);align-items:end}
+.sobre img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.sobre p{margin-top:22px;max-width:31em}.sobre h2+p{margin-top:36px}strong{font-weight:600}
+.ban{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;padding:0;margin-top:24px}.ban li{display:flex;align-items:center;gap:9px;font-size:16px}.ban svg{width:27px;height:18px;box-shadow:0 0 0 1px #15100d26}
+.frase{font:italic 400 23px/1.4 "Bodoni Moda",Didot,serif;border-top:1px solid var(--lin);padding-top:24px}
+.notas{display:grid;grid-template-columns:4fr 7fr;gap:clamp(40px,7vw,104px);align-items:start}.notas p{margin:22px 0 32px;max-width:24em}
+.notas dl div{display:grid;grid-template-columns:5fr 7fr;gap:8px 36px;padding:26px 0;border-top:1px solid var(--lin)}.notas dl div:last-child{border-bottom:1px solid var(--lin)}.notas dt{font:400 25px/1.2 "Bodoni Moda",Didot,serif}.notas dd{margin:0}
+
+.guia{display:grid;grid-template-columns:4fr 6fr;gap:clamp(44px,8vw,120px)}
+.tabs{display:flex;flex-direction:column;align-items:flex-start;margin-top:36px}
+.tabs button{background:none;border:0;padding:9px 0;min-height:44px;text-align:left;font-size:18px;opacity:.72;transition:opacity .3s,color .3s}
+.tabs button:hover{opacity:1}.tabs button[aria-pressed=true]{opacity:1;color:var(--cham);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
+.guia ol{list-style:none;padding:0}
+.guia li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 20px;padding:22px 0;border-bottom:1px solid var(--lin2)}.guia li:first-child{padding-top:0}
+.guia li b{display:block;font:italic 400 clamp(29px,3.4vw,42px)/1.2 "Bodoni Moda",Didot,serif}
+.guia small{font-size:16px;color:var(--cham)}.nota{font-size:16px;margin-top:24px;max-width:42em}
+.mas{width:46px;height:46px;border-radius:50%;border:1px solid var(--cham);background:none;color:var(--cham);font-size:22px;line-height:1;display:grid;place-items:center;transition:background .3s,color .3s}
+.mas:hover,.mas[aria-pressed=true]{background:var(--cham);color:var(--eb)}
+
+.rep-top{display:grid;grid-template-columns:7fr 4fr;gap:24px 80px;align-items:end;margin-bottom:56px}
+.rep-top p{margin-top:20px;max-width:34em}
+input:not([type=range],[type=checkbox]),select,textarea{width:100%;min-height:50px;padding:10px 0;border:0;border-bottom:1px solid #15100d80;border-radius:0;background:none;transition:border-color .3s}
+input::placeholder{color:#15100da6}
+select{appearance:none;background:linear-gradient(45deg,#0000 50%,var(--bronce) 50%) right 9px center/7px 7px no-repeat,linear-gradient(-45deg,#0000 50%,var(--bronce) 50%) right 2px center/7px 7px no-repeat}
+details{border-top:1px solid var(--lin)}details:last-of-type{border-bottom:1px solid var(--lin)}
+summary{display:flex;align-items:baseline;gap:18px;padding:24px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h3{flex:1;font-size:clamp(28px,3.6vw,44px);transition:color .3s}summary:hover h3,details[open] h3{font-style:italic;color:var(--bronce)}
+summary::after{content:"+";font:300 30px/1 "Albert Sans",sans-serif;color:var(--bronce)}details[open] summary::after{content:"–"}
+.can{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 48px;padding:6px 0 44px}
+.can button{display:flex;gap:14px;align-items:baseline;text-align:left;background:none;border:0;padding:9px 0;min-height:48px;line-height:1.35;transition:color .2s}
+.can button::before{content:"+";flex:none;width:14px;color:var(--bronce)}
+.can button:hover{color:var(--bronce)}.can button[aria-pressed=true]::before{content:"✓"}
+.can button[aria-pressed=true] span{text-decoration:underline;text-decoration-color:var(--cham);text-decoration-thickness:2px;text-underline-offset:5px}
+.can small{display:block;font-size:15px;color:#5e5248}
+
+.testi>div:first-child{display:grid;grid-template-columns:1fr auto;gap:0 40px;align-items:end;margin-bottom:52px}.testi>div>p{margin-top:18px}.testi .btn{grid-column:2;grid-row:1/3}
+#voces{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;align-items:stretch}
+.chat{background:var(--eb2);border:1px solid var(--lin2);border-radius:18px;overflow:hidden}
+.chat figcaption{display:flex;gap:14px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--lin2);font-size:15px;line-height:1.4}.chat b{display:block;font-size:17px;font-weight:500}
+.chat i{flex:none;width:46px;height:46px;border-radius:50%;background:var(--cham);color:var(--eb);display:grid;place-items:center;font:italic 400 25px/1 "Bodoni Moda",Didot,serif}
+.chat blockquote{padding:26px 22px 32px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.chat p{margin:0;background:var(--perla);color:var(--eb);padding:13px 18px;border-radius:18px;font-size:19px;line-height:1.4;max-width:90%}.chat p:first-child{border-top-left-radius:4px}
+.chat small{font-size:13px;color:#5e5248;margin-left:14px;white-space:nowrap}
+
+.vivo{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,8vw,120px);align-items:center}.vivo p{margin:24px 0 34px;max-width:30em}
+.clip{position:relative;width:100%;max-width:340px;aspect-ratio:478/638;justify-self:end;background:var(--eb)}
+.clip video{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;inset:0;width:100%;border:0;background:none}
+.play span,.yv span{position:absolute;left:0;bottom:0;display:flex;align-items:center;gap:12px;background:var(--perla);color:var(--eb);padding:14px 22px;font-weight:500}
+.yt{padding-top:0}.yt .w{display:grid;grid-template-columns:4fr 8fr;gap:clamp(24px,6vw,88px);align-items:end}.yt p{margin-top:20px}
+.yv{aspect-ratio:16/9;background:var(--eb);position:relative}.yv img,.yv iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+
+.ocas{margin-top:56px;border-top:1px solid var(--lin)}
+.ocas div{display:grid;grid-template-columns:6fr 5fr;gap:4px 40px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--lin)}
+.ocas h3{font-size:clamp(28px,3.6vw,44px)}
+.desp{background:#e6ddd0}.desp .w{display:grid;grid-template-columns:6fr 5fr;gap:24px 80px;align-items:end}.desp .btn{margin-top:30px;border-color:var(--eb)}.desp .btn:hover{background:var(--eb);color:var(--perla)}
+
+.cot{display:grid;grid-template-columns:4fr 7fr;gap:clamp(44px,7vw,100px);align-items:start}
+.cot dl{margin-top:40px}.cot dt{color:var(--cham);margin-top:24px}
+form{background:var(--perla);color:var(--eb);padding:clamp(26px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:30px 36px}
+label,legend{font-weight:500;font-size:16px}label>input,label>select,label>textarea{font-weight:400}.voz label{font-weight:400}
+.t{grid-column:1/-1}fieldset{border:0;padding:0}legend{padding:0}.chk{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:4px}
+.chk label{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400}.chk input{width:19px;height:19px;accent-color:var(--bronce)}
+.eleg{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.eleg button{border:1px solid var(--bronce);background:none;padding:8px 14px;min-height:44px;text-align:left}
+form .btn{background:var(--eb);border-color:var(--eb);color:var(--perla);width:100%}form .btn:hover{background:var(--bronce);border-color:var(--bronce);color:#fff}
+#aviso{color:#8c1d1d;font-weight:500}
+.pie{background:var(--eb);color:var(--perla);padding:72px max(6vw,22px) 110px;border-top:1px solid var(--lin2)}.pie .w{display:flex;flex-wrap:wrap;gap:24px 44px;align-items:center}.pie img{width:290px;margin-right:auto}.pie a{padding:10px 0;text-underline-offset:6px;text-decoration-color:var(--cham);text-decoration-thickness:1px}
+#barra{position:fixed;z-index:10;right:20px;bottom:max(18px,env(safe-area-inset-bottom));min-height:48px;padding:10px 24px;box-shadow:0 8px 30px #15100d59}
+
+@media(max-width:860px){
+header nav a:not(:last-child){display:none}
+.hero{display:block;min-height:0}.hero picture{position:relative;inset:auto;display:block;height:min(64svh,560px)}
+.hero picture img{object-position:50% 0}.hero picture::after{background:linear-gradient(0deg,var(--eb),#15100d00 48%)}
+.hero>div{margin-top:-86px;padding:0 0 60px}.hero p{margin:20px 0 28px;font-size:18px}.voz{width:100%}
+.sobre,.guia,.rep-top,.cot,.vivo,.yt .w,.desp .w,.notas{grid-template-columns:1fr}
+.can{grid-template-columns:1fr 1fr;gap:4px 28px}
+}
+@media(min-width:561px) and (max-width:860px){.sobre img{aspect-ratio:1;object-position:50% 12%}.vivo{grid-template-columns:300px 1fr;gap:40px}.testi h2,.sobre h2{max-width:12em}}
+@media(min-width:861px) and (max-width:1100px){header nav{gap:22px}.can{grid-template-columns:1fr 1fr}.notas dl div{grid-template-columns:1fr}.fin{align-items:flex-start}}
+@media(max-height:520px) and (orientation:landscape){header{position:static}.hero picture{height:92vh}.hero picture img{object-position:50% 14%}}
+@media(min-width:1700px){.w,.hero>div{max-width:1440px}body{font-size:18px}}
+@media(max-width:560px){.testi>div:first-child{display:block;margin-bottom:36px}.testi .btn{margin-top:26px}.clip{max-width:100%;justify-self:stretch}.notas dl div{grid-template-columns:1fr}.can,form{grid-template-columns:1fr}.ocas div{grid-template-columns:1fr}.fila,.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<a href="#inicio"><img src="logo/logo-champana.svg" alt="Diosma Soprano, inicio" width="158"></a>
+<nav aria-label="Principal"><a href="#sobre">Sobre mí</a><a href="#guia">Tu ceremonia</a><a href="#repertorio">Repertorio</a><a href="#notas">Contratación</a><a href="#cotizar">Cotizar</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+<picture><source media="(max-width:860px)" srcset="img/portada-movil.jpg"><img src="img/portada.jpg" alt="Diosma con vestido azul largo en una escalera, junto a una lámpara de cristal" fetchpriority="high"></picture>
+<div>
+<h1>Tu ceremonia, cantada en vivo</h1>
+<p>Soprano lírica para ceremonias. Bucaramanga, Colombia.</p>
+<div class="fin"><div class="fila"><a class="btn" href="#cotizar">Cotiza tu fecha</a><a class="btn l" href="#repertorio">Elige tus canciones</a></div>
+<div class="voz"><button id="pv" type="button" aria-label="Escuchar el Ave María"></button><div><label for="av">Escúchame en el Ave María</label><input id="av" type="range" min="0" max="100" value="0" step=".1"></div><audio id="au" src="media/ave-maria.mp4" preload="none"></audio></div></div>
+</div>
+</section>
+
+<section class="b" id="sobre"><div class="w sobre">
+<img src="img/retrato.jpg" alt="Retrato de Diosma con vestido blanco y negro" loading="lazy" width="717" height="1076">
+<div><h2>Cada ceremonia, una obra de arte</h2>
+<p><strong>Cantante lírica profesional</strong> con presentaciones nacionales e internacionales en Perú, Chile, Colombia y Venezuela. Formada en las más altas tradiciones del canto lírico clásico.</p>
+<ul class="ban"><li><svg viewBox="0 0 30 20" role="img" aria-label="Colombia"><path fill="#fcd116" d="M0 0h30v10H0z"/><path fill="#003893" d="M0 10h30v5H0z"/><path fill="#ce1126" d="M0 15h30v5H0z"/></svg>Colombia</li><li><svg viewBox="0 0 30 20" role="img" aria-label="Perú"><path fill="#d91023" d="M0 0h30v20H0z"/><path fill="#fff" d="M10 0h10v20H10z"/></svg>Perú</li><li><svg viewBox="0 0 30 20" role="img" aria-label="Chile"><path fill="#fff" d="M0 0h30v10H0z"/><path fill="#d52b1e" d="M0 10h30v10H0z"/><path fill="#0039a6" d="M0 0h10v10H0z"/><path fill="#fff" d="M5.00 2.40L5.61 4.16L7.47 4.20L5.99 5.32L6.53 7.10L5.00 6.04L3.47 7.10L4.01 5.32L2.53 4.20L4.39 4.16Z"/></svg>Chile</li><li><svg viewBox="0 0 30 20" role="img" aria-label="Venezuela"><path fill="#ffcc00" d="M0 0h30v6.67H0z"/><path fill="#00247d" d="M0 6.67h30v6.67H0z"/><path fill="#cf142b" d="M0 13.33h30V20H0z"/><path fill="#fff" d="M9.90 10.94L10.09 11.48L10.66 11.49L10.20 11.84L10.37 12.39L9.90 12.06L9.43 12.39L9.60 11.84L9.14 11.49L9.71 11.48Z"/><path fill="#fff" d="M10.68 9.36L10.86 9.90L11.44 9.91L10.98 10.25L11.15 10.80L10.68 10.48L10.21 10.80L10.37 10.25L9.92 9.91L10.49 9.90Z"/><path fill="#fff" d="M12.11 8.14L12.30 8.68L12.87 8.69L12.42 9.04L12.58 9.59L12.11 9.26L11.64 9.59L11.81 9.04L11.35 8.69L11.92 8.68Z"/><path fill="#fff" d="M13.99 7.48L14.17 8.03L14.75 8.04L14.29 8.38L14.46 8.93L13.99 8.60L13.52 8.93L13.68 8.38L13.22 8.04L13.80 8.03Z"/><path fill="#fff" d="M16.01 7.48L16.20 8.03L16.78 8.04L16.32 8.38L16.48 8.93L16.01 8.60L15.54 8.93L15.71 8.38L15.25 8.04L15.83 8.03Z"/><path fill="#fff" d="M17.89 8.14L18.08 8.68L18.65 8.69L18.19 9.04L18.36 9.59L17.89 9.26L17.42 9.59L17.58 9.04L17.13 8.69L17.70 8.68Z"/><path fill="#fff" d="M19.32 9.36L19.51 9.90L20.08 9.91L19.63 10.25L19.79 10.80L19.32 10.48L18.85 10.80L19.02 10.25L18.56 9.91L19.14 9.90Z"/><path fill="#fff" d="M20.10 10.94L20.29 11.48L20.86 11.49L20.40 11.84L20.57 12.39L20.10 12.06L19.63 12.39L19.80 11.84L19.34 11.49L19.91 11.48Z"/></svg>Venezuela</li></ul>
+<p>Lo que realmente marca la diferencia no es solo cómo canto… sino cómo <strong>construyo cada momento contigo</strong>. No trabajo con repertorios genéricos ni presentaciones automáticas.</p>
+<p>Cada ceremonia es diseñada de forma personalizada: tiempos, entradas y selección musical pensados para que todo fluya con intención y emoción.</p>
+<p class="frase">«Si estás buscando alguien que cante, hay muchas opciones. Pero si quieres que ese instante se sienta de verdad y quede en la memoria de todos… ahí es donde un profesional marca la diferencia.»</p></div>
+</div></section>
+
+<section class="b osc" id="guia"><div class="w guia">
+<div><h2>¿Qué suena en cada momento?</h2><p class="nota">Una guía para empezar. Agrega lo que te guste y lo ajustamos juntos.</p>
+<div class="tabs" id="tabs"></div></div>
+<div><ol id="orden"></ol><p class="nota" id="gn"></p></div>
+</div></section>
+
+<section class="b" id="repertorio"><div class="w">
+<div class="rep-top"><div><h2>Arma tu repertorio</h2><p>Toca las canciones que te emocionan. Se agregan solas a tu cotización.</p></div>
+<label>Busca una canción o un artista<input id="q" type="search" placeholder="Por ejemplo, Luis Miguel" autocomplete="off"></label></div>
+<div id="lista"></div>
+<p id="nada" hidden>No está en la lista, pero puedes pedírmela: escríbela en el formulario de cotización.</p>
+<p class="nota">¿Tienes otra canción en mente? Cuéntame cuál es y vemos cómo prepararla.</p>
+</div></section>
+
+<section class="b osc" id="testimonios"><div class="w testi">
+<div><h2>Testimonios</h2><p>Mensajes que me escriben después de cantar.</p>
+<a class="btn l" href="https://wa.me/573204364196?text=Hola%20Diosma%2C%20cantaste%20en%20mi%20ceremonia%20y%20quiero%20dejarte%20mi%20testimonio%3A%20" target="_blank" rel="noopener">Dejar mi testimonio</a></div>
+<div id="voces"></div>
+</div></section>
+
+<section class="b"><div class="w vivo">
+<div class="clip"><video id="vd" src="media/por-ti-volare.mp4" poster="img/video.jpg" preload="none" playsinline></video><button class="play" id="vp" type="button" aria-label="Reproducir video de Diosma cantando"><span></span></button></div>
+<div><h2>«Por ti volaré», en vivo</h2><p>Grabado durante una boda en la Iglesia de las Nieves, en Girón. Diciembre de 2026.</p><a class="btn l" href="https://www.instagram.com/diosmasoprano/" target="_blank" rel="noopener">Ver más en Instagram</a></div>
+</div></section>
+
+<section class="b yt" id="eucaristia" hidden><div class="w"><div><h2>Así suena una eucaristía</h2><p>Un recorrido por los cantos que pueden acompañar tu misa, de la entrada a la salida.</p></div>
+<div class="yv" id="yv"><a id="yl" href="https://youtu.be/-VJ8rizBbGg" target="_blank" rel="noopener" aria-label="Ver el compilado para eucaristía"><img id="yi" alt=""><span>Ver el compilado</span></a></div></div></section>
+
+<section class="b"><div class="w"><h2>Dónde puedo cantar</h2>
+<div class="ocas">
+<div><h3>Bodas</h3><p>Católicas, evangélicas, civiles y simbólicas.</p></div>
+<div><h3>Serenatas y sorpresas</h3><p>Canciones y dedicatoria para alguien que quieres.</p></div>
+<div><h3>Bautizos y comuniones</h3><p>Música en vivo para el día de tu hijo.</p></div>
+<div><h3>Quince años y grados</h3><p>Un momento solemne o una celebración familiar.</p></div>
+<div><h3>Renovación de votos</h3><p>Para volver a decir que sí, con su música.</p></div>
+<div><h3>Empresas y Navidad</h3><p>Actos corporativos, novenas y cierres de año.</p></div>
+</div></div></section>
+
+<section class="b desp"><div class="w"><h2>Acompañar una despedida</h2><div><p>Canto en misas exequiales, salas de velación, entregas de cenizas y misas conmemorativas. Escríbeme con el lugar y la hora, y me encargo de la música con respeto y discreción.</p><a class="btn" id="desp" href="https://wa.me/573204364196?text=Hola%20Diosma%2C%20necesito%20m%C3%BAsica%20para%20una%20despedida." target="_blank" rel="noopener">Escribir por WhatsApp</a></div></div></section>
+
+<section class="b" id="notas"><div class="w notas"><div><h2>Notas de contratación</h2><p>Todo lo que necesitas saber antes de reservar tu fecha.</p><a class="btn" href="#cotizar">Iniciar mi contratación</a></div><dl><div><dt>Cobertura geográfica</dt><dd>Las cotizaciones base son para Bucaramanga y su área metropolitana: Floridablanca, Girón y Piedecuesta. Otras localidades se cotizan con transporte adicional.</dd></div><div><dt>Sonido incluido</dt><dd>Llevo mi equipo profesional. Si el espacio es muy amplio y requiere más de un parlante, el sonido adicional se cotiza aparte.</dd></div><div><dt>Reserva de fecha con el 50 %</dt><dd>Para confirmar la fecha se solicita un abono del 50 % del valor total del servicio. El anticipo no es reembolsable.</dd></div><div><dt>Formatos con conjunto</dt><dd>Los formatos con trío o cuarteto y las experiencias temáticas requieren confirmación con un mínimo de 1 mes de anticipación.</dd></div><div><dt>Repertorio personalizado</dt><dd>Toda la selección musical se define en conjunto con el cliente, para que cada momento fluya con intención y emoción.</dd></div></dl></div></section>
+
+<section class="b osc" id="cotizar"><div class="w cot">
+<div><h2>Cuéntame de tu ceremonia</h2>
+<p class="nota">Completa los datos y recibe una propuesta a la medida de tu evento. Antes de reservar, revisa las <a href="#notas">notas de contratación</a>.</p></div>
+<form id="f" novalidate>
+<label>Nombre completo<input id="nombre" name="Nombre" autocomplete="name" required></label>
+<label>Tu WhatsApp<input id="tel" name="WhatsApp" type="tel" autocomplete="tel" required></label>
+<label>Correo (opcional)<input id="correo" name="Correo" type="email" autocomplete="email"></label>
+<label>Tipo de evento<select id="tipo" name="Evento" required><option value="">Elige una opción</option><option>Boda católica</option><option>Boda evangélica</option><option>Boda civil o simbólica</option><option>Serenata o sorpresa</option><option>Bautizo</option><option>Primera comunión</option><option>Quince años</option><option>Grado</option><option>Renovación de votos</option><option>Exequias o misa conmemorativa</option><option>Evento de empresa</option><option>Otro</option></select></label>
+<label>Fecha del evento<input id="fecha" name="Fecha" type="date" required></label>
+<label>Lugar y ciudad<input id="lugar" name="Lugar" placeholder="Iglesia, hacienda o salón" required></label>
+<fieldset class="t"><legend>¿En qué momentos quieres música?</legend><div class="chk"><label><input type="checkbox" name="Momentos" value="Ceremonia">Ceremonia</label><label><input type="checkbox" name="Momentos" value="Llegada de invitados o coctel">Llegada o coctel</label><label><input type="checkbox" name="Momentos" value="Cena">Cena</label><label><input type="checkbox" name="Momentos" value="Otro">Otro</label></div></fieldset>
+<label>Tiempo de música<select id="tiempo" name="Tiempo"><option>Aún no sé</option><option>Solo la ceremonia</option><option>1 hora</option><option>2 horas</option><option>3 horas</option></select></label>
+<label>Número de invitados<input id="inv" name="Invitados" type="number" min="1" inputmode="numeric"></label>
+<div class="t"><strong>Tus canciones</strong><div class="eleg" id="eleg"></div></div>
+<label class="t">Cuéntame más (opcional)<textarea id="msg" name="Mensaje" rows="3"></textarea></label>
+<p class="t" id="aviso" role="alert" hidden></p>
+<div class="t"><button class="btn" type="submit">Pedir cotización por WhatsApp</button><p class="nota">Se abre WhatsApp con tu mensaje listo. Solo tienes que enviarlo.</p></div>
+</form></div></section>
+</main>
+<footer class="pie"><div class="w"><img src="logo/logo-champana.svg" alt="Diosma Soprano"><a href="https://w.app/diosmasoprano" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/diosmasoprano/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@diosmarymaiz1" target="_blank" rel="noopener">YouTube</a><span>Bucaramanga, Colombia</span></div></footer>
+<a class="btn" id="barra" href="https://w.app/diosmasoprano" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+{
+const TEL='573204364196';
+/* REPERTORIO: cada línea es «Canción | Artista». Para quitar o agregar una canción, borra o escribe una línea. */
+const REP={
+'Clásico y sacro':`Ave Maria|Schubert
+Panis Angelicus|Franck
+Ave Verum Corpus|Mozart
+Laudate Dominum|Mozart
+O mio babbino caro|Puccini
+Romanza|Andrea Bocelli`,
+'Pop lírico':`Por ti volaré (Con te partirò)|Andrea Bocelli
+Hasta mi final|Il Divo
+Regresa a mí|Il Divo
+Adagio|Lara Fabian`,
+'Boleros':`Bésame mucho|Eydie Gormé
+Sabor a mí|Luis Miguel
+Historia de un amor|Eydie Gormé y Los Panchos
+Contigo en la distancia|Christina Aguilera
+Volverás|
+Mi buen amor|Gloria Estefan
+Con los años que me quedan|Gloria Estefan
+Piel canela|
+La gloria eres tú|Luis Miguel
+Usted|Luis Miguel
+Toda una vida|
+Algo contigo|`,
+'Baladas en español':`Dormir contigo|Luis Miguel
+La incondicional|Luis Miguel
+Hasta que me olvides|Luis Miguel
+Tengo todo excepto a ti|Luis Miguel
+Fría como el viento|Luis Miguel
+Nada es igual|Luis Miguel
+Pero me acuerdo de ti|Christina Aguilera
+Si tú me miras|Alejandro Sanz
+Eres mía|Alejandro Sanz
+¿Y si fuera ella?|Alejandro Sanz
+Amiga mía|Alejandro Sanz
+Se le apagó la luz|Alejandro Sanz
+Todo cambió|Camila
+Me dediqué a perderte|Alejandro Fernández
+Tu falta de querer|Mon Laferte
+La gata bajo la lluvia|Rocío Dúrcal`,
+'Baladas en inglés':`To Love You More|Céline Dion
+Because You Loved Me|Céline Dion
+My Heart Will Go On|Céline Dion
+All by Myself|Céline Dion
+The Power of Love|Céline Dion
+I Will Always Love You|Whitney Houston
+I Have Nothing|Whitney Houston
+Run to You|Whitney Houston
+Hero|Mariah Carey
+My All|Mariah Carey
+Vanishing|Mariah Carey
+Your Song|Elton John
+Can You Feel the Love Tonight|Elton John
+You'll Be in My Heart|Phil Collins
+La vie en rose|Lady Gaga
+I'll Never Love This Way Again|Dionne Warwick
+Suspended in Time|Xanadu
+Someone Like You|Adele
+All I Ask|Adele
+When We Were Young|Adele
+Perfect|Ed Sheeran
+She Used to Be Mine|Sara Bareilles
+Shallow|Lady Gaga y Bradley Cooper
+Take Me to Church|Hozier
+Stay with Me|Sam Smith
+I'm Not the Only One|Sam Smith
+If I Ain't Got You|Alicia Keys
+Almost Is Never Enough|Ariana Grande
+Lover, Please Stay|Nothing But Thieves
+Somewhere Only We Know|Keane
+Versace on the Floor|Bruno Mars
+Talking to the Moon|Bruno Mars
+When I Was Your Man|Bruno Mars
+Die with a Smile|Lady Gaga y Bruno Mars
+Risk It All (Lo arriesgo todo)|Bruno Mars
+It Will Rain|Bruno Mars`,
+'Jazz y bossa nova':`Misty|
+At Last|Etta James
+L-O-V-E|Nat King Cole
+Fly Me to the Moon|Frank Sinatra
+I'm in the Mood for Love|
+Come Fly with Me|Frank Sinatra
+My Way|Frank Sinatra
+Let's Fall in Love|
+The Way You Look Tonight|Frank Sinatra
+Save the Last Dance for Me|The Drifters
+A Kiss to Build a Dream On|Louis Armstrong
+Let's Face the Music and Dance|
+Must Be My Lucky Day|
+Love Will Come and Find Me Again|
+Dream a Little Dream of Me|
+You're Gonna Miss Me|Connie Francis
+Again|Doris Day
+No More Blues|
+Upside Down (Flor de lis)|
+Desafinado|
+Garota de Ipanema|
+Just the Two of Us|En bossa nova
+Don't Stop Me Now|En bossa nova
+Let It Be|En bossa nova
+Creep|En bossa nova
+Every Breath You Take|En bossa nova
+New Light|En bossa nova`,
+'Clásicos de los 70, 80 y 90':`Somebody to Love|Queen
+Slipping Through My Fingers|ABBA
+Magic|Olivia Newton-John
+Hopelessly Devoted to You|Olivia Newton-John
+Close to You|Carpenters
+Kiss Me|Sixpence None the Richer
+Hotel California|Eagles
+Hey Jude|The Beatles
+Ben|Michael Jackson
+I Just Can't Stop Loving You|Michael Jackson
+How Deep Is Your Love|Bee Gees
+More Than Words|Extreme
+I Just Called to Say I Love You|Stevie Wonder
+Baby Come Back|Player
+Rock with You|Michael Jackson
+The Way You Make Me Feel|Michael Jackson
+Billie Jean|Michael Jackson`,
+'Pop latino para celebrar':`Ahora te puedes marchar|Luis Miguel
+Cuando calienta el sol|Luis Miguel
+Te necesito|Luis Miguel
+Cómo es posible que a mi lado|Luis Miguel
+La chica del bikini azul|Luis Miguel
+Amor, amor, amor|Luis Miguel
+Amor prohibido|Selena
+Como la flor|Selena
+El chico del apartamento 512|Selena
+Si una vez|Selena
+No me queda más|Selena
+Corazón partío|Alejandro Sanz
+La camisa negra|Juanes
+Cuando me enamoro|Enrique Iglesias y Juan Luis Guerra
+Marimar|Thalía
+Vivir así es morir de amor|Nathy Peluso
+Te quiero|Hombres G
+Colgando en tus manos|Carlos Baute y Marta Sánchez`,
+'Soul, funk y fiesta':`Uptown Funk|Bruno Mars
+That's What I Like|Bruno Mars
+Marry You|Bruno Mars
+Locked Out of Heaven|Bruno Mars
+Just the Way You Are|Bruno Mars
+Leave the Door Open|Bruno Mars
+Skate|Bruno Mars
+I Just Might|Bruno Mars
+Let Me Love You|
+Can't Take My Eyes Off You|Frankie Valli
+I'm Still Standing|Elton John
+Mr. Blue Sky|Electric Light Orchestra
+I Will Survive|Gloria Gaynor
+Crazy|Gnarls Barkley
+Don't Start Now|Dua Lipa
+American Boy|Estelle
+Get Lucky|Daft Punk
+Isn't She Lovely|Stevie Wonder
+If I Ever Lose This Heaven|
+Gravity|John Mayer
+Haven't Met You Yet|Michael Bublé
+Cool Cat|Queen
+Let's Stay Together|Al Green
+Killing Me Softly|Roberta Flack`};
+/* GUÍA: momento y canción sugerida (el nombre debe estar igual en el repertorio) */
+const GUIA={
+'Boda católica':[[['Entrada','Ave Maria'],['Ofertorio','Laudate Dominum'],['Comunión','Panis Angelicus'],['Acción de gracias','Ave Verum Corpus'],['Salida','Por ti volaré (Con te partirò)']],'Cada parroquia tiene sus normas y algunas no admiten canciones pop. Revisamos la selección con la tuya.'],
+'Boda civil o simbólica':[[['Llegada de invitados','La vie en rose'],['Entrada','Perfect'],['Votos y anillos','Because You Loved Me'],['Firma','Contigo en la distancia'],['Salida',"Can't Take My Eyes Off You"]],'Aquí tienes libertad total: lírico, bolero, pop o una mezcla.'],
+'Serenata':[[['Para empezar','Piel canela'],['La dedicatoria','Mi buen amor'],['Para cerrar','Bésame mucho']],'Dime para quién es y qué música le gusta.'],
+'Despedida':[[['Inicio','Ave Maria'],['Comunión','Panis Angelicus'],['Despedida final','Ave Verum Corpus']],'También puedo cantar una canción que tuviera un significado especial para tu familia.']};
+
+/* TESTIMONIOS: solo mensajes reales y con permiso. Cada uno: quién, dónde, hora (opcional) y sus mensajes */
+const VOCES=[
+{quien:'Novia',donde:'Boda en la Iglesia de las Nieves, Girón',hora:'9:28 p. m.',msj:['Cantaste precioso','Muchas muchas gracias']},
+{quien:'Serenata',donde:'Sorpresa para su esposa',msj:['Mi esposa quedó aún más enamorada jajajaa, gracias por ayudarme a sorprenderla.']},
+{quien:'Exequias',donde:'En memoria de su padre',msj:['Gracias por los honores que rendiste en memoria de mi amado padre. Dios te bendiga grandemente Diosmi.']},
+];
+
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'');
+$('voces').innerHTML=VOCES.map(v=>`<figure class="chat"><figcaption><i aria-hidden="true">${esc(v.quien[0])}</i><span><b>${esc(v.quien)}</b>${esc(v.donde)}</span></figcaption><blockquote>${v.msj.map(m=>`<p>${esc(m)}${v.hora?`<small>${esc(v.hora)}</small>`:''}</p>`).join('')}</blockquote></figure>`).join('');
+const eleg=new Set(),PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg>',PAUSA='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg>';
+
+$('lista').innerHTML=Object.entries(REP).map(([g,t],i)=>`<details${i?'':' open'}><summary><h3>${g}</h3></summary><div class="can">${t.split('\n').map(l=>{const[c,a]=l.split('|');return`<button type="button" data-c="${esc(c)}" data-b="${esc(norm(l))}" aria-pressed="false"><span>${esc(c)}${a?`<small>${esc(a)}</small>`:''}</span></button>`}).join('')}</div></details>`).join('');
+$('tabs').innerHTML=Object.keys(GUIA).map(g=>`<button type="button" data-g="${g}">${g}</button>`).join('');
+const guia=g=>{const[m,n]=GUIA[g];$('orden').innerHTML=m.map(([k,c])=>`<li><div><small>${k}</small><b>${esc(c)}</b></div><button type="button" class="mas" data-c="${esc(c)}" aria-label="Agregar ${esc(c)} a mi cotización"></button></li>`).join('');$('gn').textContent=n;document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===g));pinta()};
+const pinta=()=>{
+ document.querySelectorAll('[data-c]').forEach(b=>{const s=eleg.has(b.dataset.c);b.setAttribute('aria-pressed',s);if(b.className==='mas')b.textContent=s?'✓':'+'});
+ $('eleg').innerHTML=eleg.size?[...eleg].map(c=>`<button type="button" data-x="${esc(c)}" aria-label="Quitar ${esc(c)}">${esc(c)} ×</button>`).join(''):'<span>Aún no has elegido. Puedes hacerlo en el <a href="#repertorio">repertorio</a> o dejar que te sugiera.</span>';
+ const n=eleg.size,b=$('barra');b.textContent=n?`Cotizar con ${n} ${n>1?'canciones':'canción'}`:'WhatsApp';
+ if(n){b.href='#cotizar';b.removeAttribute('target')}else{b.href='https://w.app/diosmasoprano';b.target='_blank'}
+};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.c){const c=b.dataset.c;eleg.has(c)?eleg.delete(c):eleg.add(c);pinta()}
+ else if(b.dataset.x){eleg.delete(b.dataset.x);pinta()}
+ else if(b.dataset.g)guia(b.dataset.g);
+});
+guia('Boda católica');
+new IntersectionObserver(([x])=>{$('barra').hidden=x.isIntersecting}).observe($('cotizar'));
+
+$('q').addEventListener('input',e=>{const q=norm(e.target.value.trim());let total=0;
+ document.querySelectorAll('#lista details').forEach((d,i)=>{let n=0;d.querySelectorAll('button').forEach(b=>{const s=b.dataset.b.includes(q);b.hidden=!s;n+=s});d.hidden=!n;d.open=q?true:!i;total+=n});$('nada').hidden=!!total});
+
+const au=$('au'),av=$('av'),vd=$('vd'),pv=$('pv'),vs=$('vp').firstChild;
+const est=()=>{pv.innerHTML=au.paused?PLAY:PAUSA;pv.setAttribute('aria-label',au.paused?'Escuchar el Ave María':'Pausar el Ave María');vs.innerHTML=PLAY+'Ver video';vs.hidden=!vd.paused;$('vp').setAttribute('aria-label',vd.paused?'Reproducir video de Diosma cantando':'Pausar video')};
+pv.onclick=()=>au.paused?au.play().catch(est):au.pause();$('vp').onclick=()=>vd.paused?vd.play().catch(est):vd.pause();
+au.onplay=()=>{vd.pause();est()};vd.onplay=()=>{au.pause();est()};au.onpause=vd.onpause=est;
+au.ontimeupdate=()=>{if(au.duration)av.value=au.currentTime/au.duration*100};av.oninput=()=>{if(au.duration)au.currentTime=av.value/100*au.duration};est();
+
+/* Video de YouTube: la sección aparece sola cuando el video deja de ser privado */
+const YT='-VJ8rizBbGg',yi=$('yi');
+yi.onload=()=>{if(yi.naturalWidth>120)$('eucaristia').hidden=false};yi.src=`https://i.ytimg.com/vi/${YT}/hqdefault.jpg`;
+$('yl').onclick=e=>{au.pause();vd.pause();if(!location.protocol.startsWith('http'))return;e.preventDefault();
+ const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${YT}?autoplay=1&rel=0`;f.title='Compilado de Diosma para eucaristía';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';$('yv').replaceChildren(f)};
+
+const h=new Date(),p=n=>String(n).padStart(2,'0');$('fecha').min=`${h.getFullYear()}-${p(h.getMonth()+1)}-${p(h.getDate())}`;
+const mensaje=()=>{const d=new FormData($('f')),v=k=>d.getAll(k).map(x=>x.trim()).filter(Boolean).join(', ');
+ const[a,m,dd]=v('Fecha').split('-').map(Number),fecha=new Date(a,m-1,dd).toLocaleDateString('es-CO',{day:'numeric',month:'long',year:'numeric'});
+ return['Hola Diosma, quiero cotizar música en vivo.','',...[['Nombre',v('Nombre')],['WhatsApp',v('WhatsApp')],['Correo',v('Correo')],['Evento',v('Evento')],['Fecha',fecha],['Lugar',v('Lugar')],['Momentos',v('Momentos')],['Tiempo',v('Tiempo')],['Invitados',v('Invitados')],['Canciones',[...eleg].join(', ')],['Más detalles',v('Mensaje')]].filter(x=>x[1]).map(x=>`${x[0]}: ${x[1]}`)].join('\n')};
+$('f').addEventListener('submit',e=>{e.preventDefault();const mal=[...$('f').elements].find(x=>x.willValidate&&!x.checkValidity()),av=$('aviso');
+ if(mal){av.textContent=`Revisa este dato: ${mal.closest('label').firstChild.textContent.trim()}.`;av.hidden=false;mal.focus();return}
+ av.hidden=true;const u=`https://wa.me/${TEL}?text=${encodeURIComponent(mensaje())}`;if(!window.open(u,'_blank'))location.href=u});
+}
+</script>
+</body>
+</html>
